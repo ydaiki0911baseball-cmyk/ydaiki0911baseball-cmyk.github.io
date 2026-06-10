@@ -1,0 +1,1 @@
+# ydaiki0911baseball-cmyk.github.io
